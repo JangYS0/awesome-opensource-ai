@@ -607,6 +607,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode and other coding agents for several people from a browser, with cloud or local models, approvals and a signed audit record. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/olivaresai/olivares?style=social)
 - [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - Coding agent harness with terminal and headless interfaces, SDKs, and support for multiple model providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=social)
 - [CodexHost](https://github.com/BytePioneer-AI/codex-host) - Desktop interface for coordinating coding agents across sessions and machines. LGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BytePioneer-AI/codex-host?style=social)
+- [Localix CLI](https://github.com/localixai/localix-cli) - Coding agent for the terminal, editors and CI in one Rust binary with no background daemon, working with cloud or local models (Ollama, LM Studio, llama-server) and running commands in a sandbox. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 
 #### Prompt Engineering & Structured Outputs
 
