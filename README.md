@@ -1489,6 +1489,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Tingo](https://github.com/tancheng33/tingo) - Desktop app for local Chinese meeting transcription, speaker diarization and timestamped minutes with Ollama on macOS and Windows. ![GitHub stars](https://img.shields.io/github/stars/tancheng33/tingo?style=social)
 - [Koru](https://github.com/koruworks/mono) - Desktop workspace for notes, docs, tasks and AI bots that run on your own Claude Code, Codex, Antigravity, Grok Build or Muse Code subscription, with approvals you set; bots run on Windows and Apple-silicon Macs. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koruworks/mono?style=social)
 - [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) - Cross-platform client for running and remotely accessing coding agents. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=social)
+- [Blorple](https://github.com/blorpleapp/blorple) - Android app that runs GGUF and LiteRT-LM models on the phone or connects to Ollama and OpenAI-compatible servers, with answers from your own documents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/blorpleapp/blorple?style=social)
 
 #### Agent & Voice Infrastructure
 
