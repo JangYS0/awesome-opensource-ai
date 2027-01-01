@@ -1534,7 +1534,6 @@ Good entries should have a clear reason to exist. They should help people build,
 #### AI Coding Assistants (open-source)
 
 - [Continue](https://github.com/continuedev/continue) - Open-source AI coding autopilot for VS Code & JetBrains. ![GitHub stars](https://img.shields.io/github/stars/continuedev/continue?style=social)
-- [Tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant. ![GitHub stars](https://img.shields.io/github/stars/TabbyML/tabby?style=social)
 - [Cline](https://github.com/cline/cline) - Open-source IDE coding agent that can edit files, run commands, and use tools with user approval. ![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=social)
 - [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Lets LLMs run code locally. ![GitHub stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=social)
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) - AI coding agent that runs in your terminal to edit code, execute shell commands, and manage Model Context Protocol (MCP) servers and skills. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MoonshotAI/kimi-code?style=social)
