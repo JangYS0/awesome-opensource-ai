@@ -901,6 +901,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenMotion](https://github.com/nexu-io/openmotion) - Agent-assisted motion graphics studio for creating and editing videos. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/nexu-io/openmotion?style=social)
 - [Code2Video](https://github.com/showlab/Code2Video) - Agent framework that generates educational videos by writing animation code. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/showlab/Code2Video?style=social)
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editing tool for AI agents using FFmpeg, with captioning and output checks. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=social)
+- [MakersMCP](https://github.com/MakersMCP/makersmcp) - MCP server that lets agents make launch films, brand kits and screenshots from a website and add captions, fitted music, a recorded voice and sound effects to a video, all on the user's machine. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)
 
 #### Audio / Music / Voice Generation
 
